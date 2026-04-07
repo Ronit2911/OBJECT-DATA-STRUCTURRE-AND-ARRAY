@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Objects and Arrays</title>
+</head>
+
+<body>
+    <h1>Objects and Arrays Demonstration</h1>
+    <pre id="output"></pre>
+
+    <script>
+        let output = "";
+
+        // 1. CREATE OBJECTS WITH VARIABLES
+        let person = {
+            name: "John",
+            age: 25,
+            city: "New York"
+        };
+
+        let car = {
+            brand: "Toyota",
+            model: "Camry",
+            color: "Blue"
+        };
+
+        output += "=== 1. OBJECTS CREATED ===\n";
+        output += JSON.stringify(person) + "\n";
+        output += JSON.stringify(car) + "\n\n";
+
+        // 2. ACCESS OBJECTS USING KEYS
+        output += "=== 2. ACCESS OBJECTS USING KEYS ===\n";
+        output += "person.name = " + person.name + "\n";
+        output += "person.age = " + person.age + "\n";
+        output += "car.brand = " + car.brand + "\n";
+        output += "car.color = " + car.color + "\n\n";
+
+        // 3. CREATE ARRAYS
+        let fruits = ["Apple", "Banana", "Orange", "Mango"];
+        let numbers = [10, 20, 30, 40, 50];
+
+        output += "=== 3. ARRAYS CREATED ===\n";
+        output += "fruits = " + JSON.stringify(fruits) + "\n";
+        output += "numbers = " + JSON.stringify(numbers) + "\n\n";
+
+        // 4. ACCESS ARRAYS BY INDEX
+        output += "=== 4. ACCESS ARRAYS BY INDEX ===\n";
+        output += "fruits[0] = " + fruits[0] + "\n";
+        output += "fruits[2] = " + fruits[2] + "\n";
+        output += "numbers[1] = " + numbers[1] + "\n";
+        output += "numbers[4] = " + numbers[4] + "\n\n";
+
+        // 5. USING join() FUNCTION
+        output += "=== 5. USING join() FUNCTION ===\n";
+        output += "fruits.join(', ') = " + fruits.join(", ") + "\n";
+        output += "numbers.join(' - ') = " + numbers.join(" - ") + "\n\n";
+
+        // 6. USING pop() FUNCTION
+        let fruitsCopy = [...fruits];
+        let poppedFruit = fruitsCopy.pop();
+
+        output += "=== 6. USING pop() FUNCTION ===\n";
+        output += "Original fruits = " + JSON.stringify(fruits) + "\n";
+        output += "Popped element = " + poppedFruit + "\n";
+        output += "After pop() = " + JSON.stringify(fruitsCopy) + "\n\n";
+
+        // 7. DISPLAY WHOLE ARRAY
+        output += "=== 7. DISPLAY WHOLE ARRAYS ===\n";
+        output += "fruits = " + fruits + "\n";
+        output += "numbers = " + numbers + "\n";
+
+        document.getElementById("output").textContent = output;
+        console.log(output);
+    </script>
+</body>
+
+</html>
